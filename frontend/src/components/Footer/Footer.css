@@ -1,0 +1,15 @@
+.app-footer {
+  width: 100%;
+  padding: 16px 20px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+  text-align: center;
+}
+
+.app-footer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
